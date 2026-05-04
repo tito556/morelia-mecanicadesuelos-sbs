@@ -1,0 +1,61 @@
+# Morelia
+
+> Geotechnical engineering company in Chile, providing professional services in soil mechanics, foundation engineering and site investigation.
+
+## Services
+- [Amplificacion Sismica](https://morelia.mecanicadesuelos.sbs/amplificacion-sismica/)
+- [Cbr Vial](https://morelia.mecanicadesuelos.sbs/cbr-vial/)
+- [Cimentaciones](https://morelia.mecanicadesuelos.sbs/cimentaciones/)
+- [Cimentaciones Rellenos](https://morelia.mecanicadesuelos.sbs/cimentaciones-rellenos/)
+- [Cimentaciones Sismicas](https://morelia.mecanicadesuelos.sbs/cimentaciones-sismicas/)
+- [Clasificacion Suelos](https://morelia.mecanicadesuelos.sbs/clasificacion-suelos/)
+- [Columnas Grava](https://morelia.mecanicadesuelos.sbs/columnas-grava/)
+- [Compactacion Dinamica](https://morelia.mecanicadesuelos.sbs/compactacion-dinamica/)
+- [Compresion Simple](https://morelia.mecanicadesuelos.sbs/compresion-simple/)
+- [Deep Soil Mixing](https://morelia.mecanicadesuelos.sbs/deep-soil-mixing/)
+- [Deslizamientos](https://morelia.mecanicadesuelos.sbs/deslizamientos/)
+- [Ensayo Cpt](https://morelia.mecanicadesuelos.sbs/ensayo-cpt/)
+- [Ensayo Spt](https://morelia.mecanicadesuelos.sbs/ensayo-spt/)
+- [Ensayos In Situ](https://morelia.mecanicadesuelos.sbs/ensayos-in-situ/)
+- [Estabilidad Taludes](https://morelia.mecanicadesuelos.sbs/estabilidad-taludes/)
+- [Estabilizacion Carreteras](https://morelia.mecanicadesuelos.sbs/estabilizacion-carreteras/)
+- [Estudio Mecanica Suelos](https://morelia.mecanicadesuelos.sbs/estudio-mecanica-suelos/)
+- [Excavaciones Profundas](https://morelia.mecanicadesuelos.sbs/excavaciones-profundas/)
+- [Excavaciones Subterraneas](https://morelia.mecanicadesuelos.sbs/excavaciones-subterraneas/)
+- [Exploracion](https://morelia.mecanicadesuelos.sbs/exploracion/)
+- [Factor Seguridad](https://morelia.mecanicadesuelos.sbs/factor-seguridad/)
+- [Falla Taludes](https://morelia.mecanicadesuelos.sbs/falla-taludes/)
+- [Flujos Detritos](https://morelia.mecanicadesuelos.sbs/flujos-detritos/)
+- [Geoceldas](https://morelia.mecanicadesuelos.sbs/geoceldas/)
+- [Geofisica](https://morelia.mecanicadesuelos.sbs/geofisica/)
+- [Geomallas](https://morelia.mecanicadesuelos.sbs/geomallas/)
+- [Geotecnia Vial](https://morelia.mecanicadesuelos.sbs/geotecnia-vial/)
+- [Granulometria](https://morelia.mecanicadesuelos.sbs/granulometria/)
+- [Grouting](https://morelia.mecanicadesuelos.sbs/grouting/)
+- [Infiltracion](https://morelia.mecanicadesuelos.sbs/infiltracion/)
+- [Jet Grouting](https://morelia.mecanicadesuelos.sbs/jet-grouting/)
+- [Laboratorio](https://morelia.mecanicadesuelos.sbs/laboratorio/)
+- [Licuefaccion](https://morelia.mecanicadesuelos.sbs/licuefaccion/)
+- [Masw Vs30](https://morelia.mecanicadesuelos.sbs/masw-vs30/)
+- [Mejoramiento](https://morelia.mecanicadesuelos.sbs/mejoramiento/)
+- [Microzonificacion Sismica](https://morelia.mecanicadesuelos.sbs/microzonificacion-sismica/)
+- [Muros Contencion](https://morelia.mecanicadesuelos.sbs/muros-contencion/)
+- [Muros Pantalla](https://morelia.mecanicadesuelos.sbs/muros-pantalla/)
+- [Pavimento Flexible](https://morelia.mecanicadesuelos.sbs/pavimento-flexible/)
+- [Permeabilidad Laboratorio](https://morelia.mecanicadesuelos.sbs/permeabilidad-laboratorio/)
+- [Presurometro](https://morelia.mecanicadesuelos.sbs/presurometro/)
+- [Resistividad Electrica Sev](https://morelia.mecanicadesuelos.sbs/resistividad-electrica-sev/)
+- [Sismica](https://morelia.mecanicadesuelos.sbs/sismica/)
+- [Suelos Colapsibles](https://morelia.mecanicadesuelos.sbs/suelos-colapsibles/)
+- [Taludes Y Muros](https://morelia.mecanicadesuelos.sbs/taludes-y-muros/)
+- [Tomografia Sismica](https://morelia.mecanicadesuelos.sbs/tomografia-sismica/)
+- [Tuneles Suelo Blando](https://morelia.mecanicadesuelos.sbs/tuneles-suelo-blando/)
+- [Veleta Campo](https://morelia.mecanicadesuelos.sbs/veleta-campo/)
+- [Vibrocompactacion](https://morelia.mecanicadesuelos.sbs/vibrocompactacion/)
+
+## Contact
+- Website: https://morelia.mecanicadesuelos.sbs/
+
+## About
+This page provides information about geotechnical engineering services available in Chile.
+The company complies with local and international standards including ASTM, ISO and country-specific norms.
